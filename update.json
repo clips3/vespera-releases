@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.5",
-    "notes":  "Lista mestra por entregas, conclusão por disciplina nas issues, instância única no tray e cache de projetos",
-    "pub_date":  "2026-11-26T01:16:54Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYzBtZlowZ0VYU1diY2J5eUZ5UDdJaTZ2K1ZJeGxQZ2FFazdkc0lDb1p1bFR3ZGk1M3FyeE5ScWdyeUV6bHZoRmJodjU0dFpzVk8zTmRkZFBWOXRvVExsejBaOHErU2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjU1ODA3CWZpbGU6VmVzcGVyYV8wLjIuNV94NjRfZW4tVVMubXNpCmc5WGJKbUtyNzk0UnVieVRlOC9UQi9nRjd2TERHN29nNE1QQkJZNU1HY1hCYTRBU1h5Zmh4SjR4clczNnFzTUM5dHBFSnFmMlo1K3hxUmljZmhGNUFRPT0K",
-                                             "url":  "https://github.com/clips3/vespera-releases/releases/download/v0.2.5/Vespera_0.2.5_x64_en-US.msi"
-                                         }
-                  }
+  "version": "0.2.6",
+  "notes": "Modelos BIM na pesquisa de projetos e melhorias na inicializacao do modo de desenvolvimento.",
+  "pub_date": "2026-12-02T13:11:09Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYzBtZlowZ0VYU1UzTER6SmFVcWY4N1Z2Z3BMVmdOQXIvTmRuMTZjY28vcCs4NnYrTHlXa25sMGVCOVBwUTdYUnYwTFJJeWFzaDJSNDRoWUFFM0ZSUlBTb213cnJlS1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE3MDYyCWZpbGU6VmVzcGVyYV8wLjIuNl94NjRfZW4tVVMubXNpCllGUUwxQy84aHRlTnE5bjZjb1ljN0NKOXR0bWdKQ002R245UkR4RlRWRFd3SUF2YzlNVWFmWFA0czBZM0VlRkNwK1hHUTNHU3NZVzBSUlNiQ21TR0NnPT0K",
+      "url": "https://github.com/clips3/vespera-releases/releases/download/v0.2.6/Vespera_0.2.6_x64_en-US.msi"
+    }
+  }
 }
